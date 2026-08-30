@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumr</title>
+<style>
+  :root{ --bg:#F5F5F8; --surface:#FFFFFF; --ink:#14161B; --ink-soft:#53555F; --border:#DEDEE6;
+    --violet:#7C3AED; --indigo:#4338CA; --gold:#D9A62B; }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0F1013; --surface:#1B1D24; --ink:#EDEDF2; --ink-soft:#A0A2AD; --border:#2E313C; }
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,sans-serif;
+    min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .wrap{ width:100%; max-width:420px; }
+  .word{ font-size:15px; font-weight:800; letter-spacing:.04em; color:var(--violet); margin-bottom:6px; }
+  h1{ font-size:26px; margin:0 0 8px; }
+  p.sub{ color:var(--ink-soft); font-size:14.5px; line-height:1.5; margin:0 0 28px; }
+  .card{
+    display:flex; align-items:center; gap:14px; background:var(--surface); border:1px solid var(--border);
+    border-radius:16px; padding:18px 20px; margin-bottom:14px; text-decoration:none; color:inherit;
+    box-shadow:0 1px 2px rgba(20,22,27,.04), 0 8px 24px rgba(20,22,27,.06);
+  }
+  .dot{ width:44px; height:44px; border-radius:50%; flex:none; display:flex; align-items:center; justify-content:center;
+    font-size:20px; color:#fff; font-weight:800; }
+  .dot.starter{ background:var(--violet); }
+  .dot.actor{ background:var(--indigo); }
+  .card-title{ font-size:16px; font-weight:700; margin-bottom:2px; }
+  .card-sub{ font-size:12.5px; color:var(--ink-soft); }
+  .arrow{ margin-left:auto; color:var(--ink-soft); font-size:18px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="word">RUMR</div>
+    <h1>Word of mouth, on demand.</h1>
+    <p class="sub">Two installable apps, one live backend. Open the one that's yours — each keeps its own separate identity, even in the same browser.</p>
+    <a class="card" href="./starter/">
+      <div class="dot starter">R</div>
+      <div>
+        <div class="card-title">Rumr</div>
+        <div class="card-sub">Request a rumor — the Starter app</div>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+    <a class="card" href="./actor/">
+      <div class="dot actor">A</div>
+      <div>
+        <div class="card-title">Rumr Actor</div>
+        <div class="card-sub">Get matched, get paid — the earner app</div>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+</body>
+</html>
